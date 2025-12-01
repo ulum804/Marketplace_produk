@@ -1,0 +1,17 @@
+# File konfigurasi sensitif
+koneksi.php
+.env
+
+# File log atau backup
+*.log
+*.bak
+*.tmp
+
+# File sistem/IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Folder upload sementara (jika ada)
+# uploads/tmp/
